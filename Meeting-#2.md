@@ -77,12 +77,19 @@ Having a clear understanding of the whole flow of the project, from front to bac
 
 ### What did you work on this week?
 
+I finished planning out all the designs that we know of so far along with Ryan, as well as configured my IDE to be using Sass and Tailwind, and then I got started on a bit of the job postings page
+
 ### What do you plan on working on going forward?
+
+I plan on finishing the job postings page, job detail page and possibly the find jobs page
 
 ### Did you have any troubles on the process so far?
 
+I found that I didn't have too much time to work on the Co-op page unfortunately, I ended up getting really held up from one giant assignment from another class and I didn't want to leave it out. Now I just have to catch up from that now.
+
 ### If so can discuss the troubles and what might stop you from going forward and how can you improve?
 
+I could've definitely finished it earlier or faster, I did start the other class's assignment early but I ended up splitting my work throughout multiple days too much. I should be trying to find room for other classes, especially this class
 
 
 ## Emil Jan Sangil
