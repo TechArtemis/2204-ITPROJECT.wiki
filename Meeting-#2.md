@@ -133,7 +133,7 @@ I worked on the proposal user story which are plan A and Plan B.
 
 ### What do you plan on working on going forward?
 
-I am planning of working on the implementation of the MongoDB and Cloudinary 
+I am planning of working on the implementation of the MongoDB and Cloudinary, and if we have more time and information I will change the schemas/model that the client wants.
 
 ### Did you have any troubles on the process so far?
 
