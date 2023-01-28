@@ -98,12 +98,19 @@ Having a clear understanding of the whole flow of the project, from front to bac
 
 ### What did you work on this week?
 
+Worked on actions for the API calls to the back-end using Mongoose. Co-wrote the schema updates. Checked the pull requests
+
 ### What do you plan on working on going forward?
+
+Refining the actions, working on the API with Emil. We plan on using REGEX for checking in the front-end.
 
 ### Did you have any troubles on the process so far?
 
+Just getting a FINALIZED version of the back-end, we're still communicating with one of our stake-holder on how to verify if a student is a CST student.
+
 ### If so can discuss the troubles and what might stop you from going forward and how can you improve?
 
+Nothing is stopping progress, it just takes time to verify parts of the website.
 
 
 ## Lorenz Castillo
