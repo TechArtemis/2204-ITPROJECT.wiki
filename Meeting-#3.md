@@ -71,10 +71,18 @@
 
 **What did you work on this week?**
 
-I worked on the adding actions for the student, admin and jobposting. 
+- Implemented the Mongodb database and cloudinary. 
+- Added action for the student, admin and jobposting.
+- Revise the schema and removed unnecessary models like Job Application
 
 **What do you plan on working on going forward?**
 
+- Going to make an API for GET method for student, Job Posting and Admin.
+
 **Did you have any troubles on the process so far?**
 
+- Yes
+
 **If so can discuss the troubles and what might stop you from going forward and how can you improve?**
+
+- We need to clarify somethings with the IT team of VCC in order to make necessary adjustments
