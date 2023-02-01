@@ -71,6 +71,8 @@
 
 **What did you work on this week?**
 
+I worked on the adding actions for the student, admin and jobposting. 
+
 **What do you plan on working on going forward?**
 
 **Did you have any troubles on the process so far?**
