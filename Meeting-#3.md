@@ -37,6 +37,8 @@
 
 **If so can discuss the troubles and what might stop you from going forward and how can you improve?**
 
+### Ryan Urbien
+
 What did you work on this week?
 
 For this week, i started coding and worked on the submission part of the job postings for the company side where they fill up
