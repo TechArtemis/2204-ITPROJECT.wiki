@@ -39,21 +39,21 @@
 
 ### Ryan Urbien
 
-What did you work on this week?
+**What did you work on this week?**
 
 For this week, i started coding and worked on the submission part of the job postings for the company side where they fill up
 necessary info regarding their company and the job post. So far, 
 Its just a based UI of the pages.
 
-What do you plan on working on going forward?
+**What do you plan on working on going forward?**
 
 I planned on working with the connecting the job posting page and actually able to post jobs in the actual page where users/students can view.
 
-Did you have any troubles on the process so far?
+**Did you have any troubles on the process so far?**
 
 So far, I didn’t have any trouble because we just started coding and I have a bit of experience with the tech stack.
 
-If so can discuss the troubles and what might stop you from going forward and how can you improve?
+**If so can discuss the troubles and what might stop you from going forward and how can you improve?**
 
 
 
