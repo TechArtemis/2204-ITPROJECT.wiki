@@ -116,7 +116,7 @@ None
 
 **What do you plan on working on going forward?**
 
-- Going to make an API for GET method for student, Job Posting and Admin.
+- Make other functions and also some PUT API end for for changing data for students and admin like password
 
 **Did you have any troubles on the process so far?**
 
