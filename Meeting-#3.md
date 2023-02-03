@@ -40,7 +40,7 @@
 
 **What do you plan on working on going forward?**
 
-* I plan on connecting our input fields on our UI design for our login,signup,and password reset pages.
+* I plan on connecting our input fields on our UI design for our login, signup, and password reset pages.
 * Further implementing requirements for key stakeholders on the overall application
 * Creating and assigning new tasks on the project plan
 * Implementing the single sign on service that is used by the school onto our page
@@ -85,11 +85,19 @@ necessary info regarding their company and the job post. So far, Its just a base
 
 **What did you work on this week?**
 
+* For this week I started working on the Job Postings home page as well as working on the admin page to approve or disapprove jobs that are requesting to be posted on the website.
+
 **What do you plan on working on going forward?**
+
+* I plan on brushing up the two pages more so it's more user friendly as well as finishing up the admin page for all of us to use.
 
 **Did you have any troubles on the process so far?**
 
+* I couldn't get a good hang of Tailwind unfortunately, so I ended up switching to a different UIKit called ChakraUI and I was able to execute my first page way easier than executing it with Tailwind.
+
 **If so can discuss the troubles and what might stop you from going forward and how can you improve?**
+
+* We mostly switched to Sass and ChakraUI to not use two UIKits at the same time, and if I wanted to learn how to use Tailwind I can always practice it later on after the project is finished to get myself more comfortable with it.
 
 ### Emil Jan Sangil
 
