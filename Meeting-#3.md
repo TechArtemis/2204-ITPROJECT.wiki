@@ -112,6 +112,7 @@ None
 - Implemented the Mongodb database and cloudinary. 
 - Added action for the student, admin and jobposting.
 - Revise the schema and removed unnecessary models like Job Application
+- Made a GET API end point for Student and Job Posting Model for getting the data
 
 **What do you plan on working on going forward?**
 
