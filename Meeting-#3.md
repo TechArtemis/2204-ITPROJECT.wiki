@@ -75,9 +75,15 @@ necessary info regarding their company and the job post. So far, Its just a base
 
 **What did you work on this week?**
 
+* Made actions for the APIs to call. Made API methods like: POST, GET, and PUT
+
 **What do you plan on working on going forward?**
 
+* Refining the APIs and Actions if there are any errors. Make sure that the MVP is met.
+
 **Did you have any troubles on the process so far?**
+
+None
 
 **If so can discuss the troubles and what might stop you from going forward and how can you improve?**
 
