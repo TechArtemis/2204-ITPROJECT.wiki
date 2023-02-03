@@ -27,15 +27,34 @@
 
 ## Members summary points
 
+** Further developing backend
+** Running into hurdles with implementing code
+** Further questions towards design and code integration
+
 ### Steven Uhm
 
 **What did you work on this week?**
 
+** Held meetings for our software teams and tried working through our design problems and backend logic
+** Coded a UI design for our login page, sign up page, password reset pages which is just a view for now. 
+** Scheduled meetings with external stakeholders
+
 **What do you plan on working on going forward?**
+
+** I plan on connecting our input fields on our UI design for our login,signup,and password reset pages.
+** Further implementing requirements for key stakeholders on the overall application
+** Creating and assigning new tasks on the project plan
+** Implementing the single sign on service that is used by the school onto our page
+** Further implementing the requirements received from stakeholders
 
 **Did you have any troubles on the process so far?**
 
+** Ran into complications with our backend data schemas because certain data schemas weren't needed such as the company sign up
+** We reiterated our data schema so that it match better but we're continuously changing our plans to match our needs but it's requiring more time to code. 
+
 **If so can discuss the troubles and what might stop you from going forward and how can you improve?**
+
+** We have to gain more knowledge from our meetings with stakeholders and with continuous talks with team members and stakeholders our future goal is becoming more clear so with this we're building more steps to improving our code.  
 
 ### Ryan Urbien
 
