@@ -136,7 +136,7 @@ I could've definitely finished it earlier or faster, I did start the other class
 
 ### What did you work on this week?
 
-I worked on the proposal user story which are plan A and Plan B. 
+I worked on the proposal user story which are plan A and Plan B. Implemented the Mongodb database and cloudinary. Added action for the student, admin and jobposting.
 
 ### What do you plan on working on going forward?
 
