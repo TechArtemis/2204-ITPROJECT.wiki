@@ -1,22 +1,24 @@
 # Meeting Minutes ( Date placeholder ) 
 
-[Link text Here](https://link-url-here.org)
+[Shareholder Meeting with Reza Nezami](https://vccca.sharepoint.com/:v:/r/sites/CSTP2204-2301-Team1/Shared%20Documents/General/Recordings/Meeting%20now-20230209_110344-Meeting%20Recording.mp4?csf=1&web=1&e=R36GuH)
 
 ## Meeting summary points
 
-1. 
-2.
-3.
+1. Login, and Sign up UI
+2. Connecting Next Auth with front end design
+3. Holding Stakeholder meeting with Reza Nezami
 
 ### Team members attended
 
-* 
-*
-*
-*
-*
+* Steven Uhm
+* Ryan Urbien
+* Emil Jan-Sangil
+* Alejandro Jesus Martin
+* Lorenz Castillo
 
 #### Meeting Notes
+
+This meeting update covered finishing design elements for login and signup pages and connecting them with backend logic and NextAuth. We also held a stakeholder meeting with Reza Nezami to clarify overall flow of application and getting insight on security issues with Login, sign up , Admin, and company job posting form. We clarified those security issues and have decided to work on our own login by using unique identifiers in school email pattern ex. 000455287@student.vcc.ca is only tied to the individual student and alumni students have access to this email. 
 
 ### Questions asked
 
@@ -31,11 +33,19 @@
 
 **What did you work on this week?**
 
+I worked on converting the frontend library from tailwind css to chakra UI and helped connect the front end login and signup page with NextAuth with the help of AJ. 
+
 **What do you plan on working on going forward?**
+
+I plan to work on building out the Home page for our application and continuing to integrate the front end with the backend apis. Also fixing up more design for the signup page. I also plan on updating the project plan as we go forward.
 
 **Did you have any troubles on the process so far?**
 
+I had quite a bottlenecks as converting the UI from one frontend library to another was challenging to learn and adapt but overall shouldn't be an issue going forward. Also by talking to key stakeholders I verified a lot of our issues for the security of the application but other issues such as creating the email service on our page for password reset may have some issues.
+
 **If so can discuss the troubles and what might stop you from going forward and how can you improve?**
+
+As stated above fixing issues with the signup page design was one of the troubles but shouldn't be a issue going forward but building out the backend for the login and signup may take longer then expected but I plan to improve on my communication with my team and working with my team members to improve my individual skills on coding out the page.
 
 ### Ryan Urbien
 
