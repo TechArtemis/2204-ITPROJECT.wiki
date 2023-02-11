@@ -1,6 +1,6 @@
 # Meeting Minutes ( Date placeholder ) 
 
-[Shareholder Meeting with Reza Nezami](https://vccca.sharepoint.com/:v:/r/sites/CSTP2204-2301-Team1/Shared%20Documents/General/Recordings/Meeting%20now-20230209_110344-Meeting%20Recording.mp4?csf=1&web=1&e=R36GuH)
+[Shareholder Meeting with Reza Nezami](https://youtu.be/13kQHwH1jxY)
 
 ## Meeting summary points
 
