@@ -80,9 +80,13 @@ As stated above fixing issues with the signup page design was one of the trouble
 ### Emil Jan Sangil
 
 **What did you work on this week?**
+I worked with Ryan to connect the backend and frontend of the Job Posting and Fixed the database connection
 
 **What do you plan on working on going forward?**
+I will work on adding the image in the Job Posting models, add multer and api for the image uploading to cloudinary and also add favorites in the student schema to store and track their favorite job posting.
 
 **Did you have any troubles on the process so far?**
+none
 
 **If so can discuss the troubles and what might stop you from going forward and how can you improve?**
+none
