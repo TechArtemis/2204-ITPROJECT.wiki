@@ -51,11 +51,20 @@ As stated above fixing issues with the signup page design was one of the trouble
 
 **What did you work on this week?**
 
+I worked on the Company Info, Job Info and Job Details Form along with Emil, we're able to post data into the database. Also, I converted three pages into one to be make it more efficient and organized.
+
 **What do you plan on working on going forward?**
+
+I planned going forward, I want to worked on getting the data to display in the pages using the card component. Also, I'm going to work on implementing other functionality such as the filters and create other components that's needed.
 
 **Did you have any troubles on the process so far?**
 
+Yes, I had troubles connecting the data from back to front throughout the whole process.
+
 **If so can discuss the troubles and what might stop you from going forward and how can you improve?**
+
+I planned to work alongside one of the backend team to help me better understand or resolve any issues I encounter.
+
 
 ### Alejandro Jesus Martin
 
