@@ -70,11 +70,19 @@ I planned to work alongside one of the backend team to help me better understand
 
 **What did you work on this week?**
 
+I was busy with another class' project so I couldn't do much, what I did do though was help Steven fix some of the errors that he was experiencing. I also fixed the error with Cloudinary images
+
 **What do you plan on working on going forward?**
+
+
 
 **Did you have any troubles on the process so far?**
 
+I was just busy with another class, but no trouble with coding so far.
+
 **If so can discuss the troubles and what might stop you from going forward and how can you improve?**
+
+None
 
 ### Lorenz Castillo
 
