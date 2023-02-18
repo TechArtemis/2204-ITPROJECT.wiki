@@ -80,11 +80,19 @@ I planned to work alongside one of the backend team to help me better understand
 
 **What did you work on this week?**
 
+For this week, the only thing I worked on was a little bit of the "Add to Favourites" feature where the user can click the heart icon and it'll save for them to see later on.
+
 **What do you plan on working on going forward?**
+
+I plan on continuing working on the add to favourites features along with Emil and I just plan on brushing up a few pages with Ryan
 
 **Did you have any troubles on the process so far?**
 
+I had a lot of time actually trying to find time for this week and last week since all the midterms happened this week and I had to study up for all those classes
+
 **If so can discuss the troubles and what might stop you from going forward and how can you improve?**
+
+Regarding improving my issue above, nothing I can think of since I just had too much work lined up for me that I had to manage
 
 ### Emil Jan Sangil
 
